@@ -1,0 +1,12 @@
+[submodule "users/hendrikmi"]
+	path = users/hendrikmi
+	url = https://github.com/hendrikmi/dotfiles.git
+[submodule "users/zazencodes"]
+	path = users/zazencodes
+	url = https://github.com/zazencodes/dotfiles
+[submodule "users/me"]
+	path = users/me
+	url = https://github.com/brianstewart-cl/dotfiles.git
+[submodule "users/ThePrimeagen"]
+	path = users/ThePrimeagen
+	url = https://github.com/ThePrimeagen/.dotfiles
