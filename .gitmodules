@@ -1,24 +1,27 @@
-[submodule "users/hendrikmi"]
-	path = users/hendrikmi
+[submodule "dotfiles/hendrikmi"]
+	path = dotfiles/hendrikmi
 	url = https://github.com/hendrikmi/dotfiles.git
-[submodule "users/zazencodes"]
-	path = users/zazencodes
+[submodule "dotfiles/zazencodes"]
+	path = dotfiles/zazencodes
 	url = https://github.com/zazencodes/dotfiles
-[submodule "users/me"]
-	path = users/me
+[submodule "dotfiles/me"]
+	path = dotfiles/me
 	url = https://github.com/brianstewart-cl/dotfiles.git
-[submodule "users/ThePrimeagen"]
-	path = users/ThePrimeagen
+[submodule "dotfiles/ThePrimeagen"]
+	path = dotfiles/ThePrimeagen
 	url = https://github.com/ThePrimeagen/.dotfiles
-[submodule "users/omerxx"]
-	path = users/omerxx
+[submodule "dotfiles/omerxx"]
+	path = dotfiles/omerxx
 	url = https://github.com/omerxx/dotfiles
-[submodule "users/BreadOnPenguins/nvim"]
-	path = users/BreadOnPenguins/nvim
+[submodule "dotfiles/BreadOnPenguins/nvim"]
+	path = dotfiles/BreadOnPenguins/nvim
 	url = https://github.com/BreadOnPenguins/nvim
-[submodule "users/BreadOnPenguins/dots"]
-	path = users/BreadOnPenguins/dots
+[submodule "dotfiles/BreadOnPenguins/dots"]
+	path = dotfiles/BreadOnPenguins/dots
 	url = https://github.com/BreadOnPenguins/dots.git
-[submodule "users/owainlewis"]
-	path = users/owainlewis
+[submodule "dotfiles/owainlewis"]
+	path = dotfiles/owainlewis
 	url = https://github.com/owainlewis/dotfiles
+[submodule "extras/dot"]
+	path = extras/dot
+	url = https://github.com/pablopunk/dot.git

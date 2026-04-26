@@ -2,6 +2,9 @@ dotzoo
 ======
 An exhibition of other people's dotfile repos, for exploration, inspiration and exchange of useful ideas.
 
+- `dotfiles/` — dotfile/config repos
+- `extras/` — adjacent repos of interest that aren't strictly dotfiles/configs
+
 ### Useful Submodule Commands
 
 Clone with submodules:
