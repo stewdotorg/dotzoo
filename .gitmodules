@@ -13,12 +13,12 @@
 [submodule "users/omerxx"]
 	path = users/omerxx
 	url = https://github.com/omerxx/dotfiles
-[submodule "foo"]
-	path = foo
-	url = https://github.com/BreadOnPenguins/nvim
 [submodule "users/BreadOnPenguins/nvim"]
 	path = users/BreadOnPenguins/nvim
 	url = https://github.com/BreadOnPenguins/nvim
 [submodule "users/BreadOnPenguins/dots"]
 	path = users/BreadOnPenguins/dots
 	url = https://github.com/BreadOnPenguins/dots.git
+[submodule "users/owainlewis"]
+	path = users/owainlewis
+	url = https://github.com/owainlewis/dotfiles
