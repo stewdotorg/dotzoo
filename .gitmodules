@@ -31,3 +31,6 @@
 [submodule "dotfiles/nicknisi"]
 	path = dotfiles/nicknisi
 	url = https://github.com/nicknisi/dotfiles
+[submodule "dotfiles/.dotfiles"]
+	path = dotfiles/.dotfiles
+	url = git@github.com:dmmulroy/.dotfiles.git
