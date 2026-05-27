@@ -25,3 +25,6 @@
 [submodule "extras/dot"]
 	path = extras/dot
 	url = https://github.com/pablopunk/dot.git
+[submodule "dotfiles/linkarzu"]
+	path = dotfiles/linkarzu
+	url = https://github.com/linkarzu/dotfiles-latest.git
