@@ -28,3 +28,6 @@
 [submodule "dotfiles/linkarzu"]
 	path = dotfiles/linkarzu
 	url = https://github.com/linkarzu/dotfiles-latest.git
+[submodule "dotfiles/nicknisi"]
+	path = dotfiles/nicknisi
+	url = https://github.com/nicknisi/dotfiles
