@@ -6,7 +6,7 @@
 	url = https://github.com/zazencodes/dotfiles
 [submodule "dotfiles/me"]
 	path = dotfiles/me
-	url = git@github.com:stewdotorg/dotfiles.git
+	url = https://github.com/stewdotorg/dotfiles.git
 [submodule "dotfiles/ThePrimeagen"]
 	path = dotfiles/ThePrimeagen
 	url = https://github.com/ThePrimeagen/.dotfiles
@@ -33,7 +33,7 @@
 	url = https://github.com/nicknisi/dotfiles
 [submodule "dotfiles/.dotfiles"]
 	path = dotfiles/.dotfiles
-	url = git@github.com:dmmulroy/.dotfiles.git
+	url = https://github.com/dmmulroy/.dotfiles.git
 [submodule "dotfiles/afonsocarlos"]
 	path = dotfiles/afonsocarlos
-	url = git@github.com:afonsocarlos/dotfiles.git
+	url = https://github.com/afonsocarlos/dotfiles.git
